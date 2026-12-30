@@ -1,0 +1,165 @@
+{
+  "hero-sky": {
+    "width": 1664,
+    "height": 2080,
+    "widths": [
+      480,
+      800,
+      1200,
+      1664
+    ],
+    "alpha": false
+  },
+  "hero-wide": {
+    "width": 2560,
+    "height": 1440,
+    "widths": [
+      960,
+      1600,
+      2560
+    ],
+    "alpha": false
+  },
+  "poster": {
+    "width": 1664,
+    "height": 2080,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "alpha": false
+  },
+  "pune-social": {
+    "width": 1664,
+    "height": 2080,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "alpha": false
+  },
+  "pune-share": {
+    "width": 1664,
+    "height": 2080,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "alpha": false
+  },
+  "group-moods": {
+    "width": 1632,
+    "height": 2176,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "alpha": false
+  },
+  "portrait": {
+    "width": 1440,
+    "height": 2560,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "alpha": false
+  },
+  "airfry-closeup": {
+    "width": 1920,
+    "height": 1920,
+    "widths": [
+      480,
+      960,
+      1440
+    ],
+    "alpha": false
+  },
+  "menu-lineup": {
+    "width": 2304,
+    "height": 1536,
+    "widths": [
+      960,
+      1600,
+      2304
+    ],
+    "alpha": false
+  },
+  "bowl-hand": {
+    "width": 1385,
+    "height": 2020,
+    "widths": [
+      480,
+      640,
+      800,
+      1200
+    ],
+    "alpha": true
+  },
+  "bowl-loaded": {
+    "width": 1567,
+    "height": 1330,
+    "widths": [
+      480,
+      800,
+      1200,
+      1567
+    ],
+    "alpha": true
+  },
+  "bowl-container": {
+    "width": 1567,
+    "height": 1330,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "alpha": true
+  },
+  "bowl-mound": {
+    "width": 1567,
+    "height": 1330,
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "alpha": true
+  },
+  "b-paneer": {
+    "width": 762,
+    "height": 820,
+    "widths": [
+      320,
+      640,
+      762
+    ],
+    "alpha": true
+  },
+  "b-chicken": {
+    "width": 785,
+    "height": 792,
+    "widths": [
+      320,
+      640,
+      785
+    ],
+    "alpha": true
+  },
+  "b-tofu": {
+    "width": 751,
+    "height": 818,
+    "widths": [
+      320,
+      640,
+      751
+    ],
+    "alpha": true
+  }
+}

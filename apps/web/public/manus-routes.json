@@ -1,0 +1,13 @@
+{
+  "routes": [
+    { "path": "/", "title": "munchUP — Made for Your Cravings" },
+    { "path": "/menu", "title": "munchUP Menu" },
+    { "path": "/menu/:slug", "title": "munchUP Bowl" },
+    { "path": "/how-it-works", "title": "How munchUP Works" },
+    { "path": "/about", "title": "About munchUP" },
+    { "path": "/locations", "title": "munchUP Pune Delivery Areas" },
+    { "path": "/contact", "title": "Contact munchUP" },
+    { "path": "/terms", "title": "Terms" },
+    { "path": "/privacy", "title": "Privacy" }
+  ]
+}

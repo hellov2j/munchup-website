@@ -1,0 +1,27 @@
+{
+  "name": "munchup",
+  "private": true,
+  "version": "1.0.0",
+  "description": "munchUP website: air-fried loaded fries bowls, Pune. React frontend + Node.js API.",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "pnpm --filter @munchup/web build && pnpm --filter @munchup/api build",
+    "start": "node apps/api/dist/server.mjs",
+    "preview": "pnpm build && pnpm start",
+    "assets:process": "node scripts/process-assets.mjs",
+    "typecheck": "tsc -p apps/web/tsconfig.json --noEmit && tsc -p apps/api/tsconfig.json --noEmit",
+    "test": "node --import tsx --test packages/content/test/*.test.ts apps/api/test/*.test.ts",
+    "test:e2e": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright": "^1.50.0",
+    "sharp": "^0.34.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "@types/node": "^22.10.0"
+  }
+}

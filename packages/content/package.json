@@ -1,0 +1,8 @@
+{
+  "name": "@munchup/content",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "description": "Typed launch content shared by the web app and the API: menu, delivery areas, routes and metadata, order links, analytics allowlist."
+}
